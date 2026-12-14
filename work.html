@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work — Ryan Mercer</title>
+<meta name="description" content="Live session recordings and interviews recorded, mixed and mastered by Ryan Mercer at WSUM 91.7 FM, with video.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Work — Ryan Mercer">
+<meta property="og:description" content="Session recordings, interviews and video.">
+<meta property="og:image" content="https://ryamercer.github.io/portfolio/img/drum-kit-miked-up.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316161a'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='15' text-anchor='middle' fill='white'%3ERM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="wordmark" href="index.html">Ryan Mercer</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="work.html" aria-current="page">Work</a>
+      <a href="process.html">Process</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <div class="page-head">
+      <h1 class="page-title">Work</h1>
+      <p class="lede">Live sessions and interviews from WSUM 91.7 FM in Madison. Press Play to listen, or Watch where there&rsquo;s a video.</p>
+    </div>
+
+    <section class="section tight">
+      <div class="feature">
+        <div class="feature-media">
+          <button class="facade" id="facade" type="button" aria-label="Play the video">
+            <img id="facadeImg" alt="" width="1280" height="720">
+            <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></svg></span>
+          </button>
+          <div class="embed" id="featEmbed" hidden></div>
+        </div>
+        <div class="feature-text">
+          <p class="eyebrow">On air</p>
+          <h2 class="h2" id="featTitle"></h2>
+          <p class="sub" id="featSub"></p>
+          <p>A talk-show style broadcast on how WSUM Snake Sessions are made, with the music director, the video director and me, the station&rsquo;s assistant technical director.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="h2">Music</h2>
+      <p class="lede" style="margin-bottom:24px">Live Snake Sessions, newest first. Each is an excerpt of the set.</p>
+      <dl class="spec" style="margin-bottom:36px">
+        <div><dt>Recording tech</dt><dd>Placed and patched every mic and input.</dd></div>
+        <div><dt>Audio tech</dt><dd>Set up the stage, the control room and the signal flow.</dd></div>
+        <div><dt>Recording</dt><dd>Captured each set as a multitrack in Adobe Audition.</dd></div>
+        <div><dt>Live mix</dt><dd>Mixed the band on an Allen &amp; Heath SQ5 for the FM broadcast and ran each artist&rsquo;s monitor mix.</dd></div>
+        <div><dt>Mastering</dt><dd>Mixed and mastered the recording in Adobe Audition for YouTube and streaming platforms.</dd></div>
+      </dl>
+      <noscript><p class="empty-note">The recordings list needs JavaScript turned on.</p></noscript>
+      <ul class="rec-list" id="musicList"></ul>
+    </section>
+
+    <section class="section">
+      <h2 class="h2">Interviews</h2>
+      <p class="lede" style="margin-bottom:24px">Artist interviews recorded after sessions.</p>
+      <dl class="spec" style="margin-bottom:36px">
+        <div><dt>Recording and mix</dt><dd>Recorded and mixed for FM and for streaming, on Shure SM58s.</dd></div>
+        <div><dt>Interviewing</dt><dd>The interviews were conducted by others at the station. I handled the audio.</dd></div>
+      </dl>
+      <ul class="rec-list" id="interviewList"></ul>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap bar">
+    <span>&copy; 2026 Ryan Mercer</span>
+    <span class="links">
+      <a href="mailto:rmercer105@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/ryan-mercer-7b6152267/" rel="noopener">LinkedIn</a>
+    </span>
+  </div>
+</footer>
+
+<div class="player" id="player" hidden>
+  <button class="pp" id="pp" type="button" aria-label="Play"></button>
+  <div class="p-meta">
+    <div class="p-title" id="pTitle"></div>
+    <div class="p-sub" id="pSub"></div>
+  </div>
+  <div class="p-scrub">
+    <span class="p-time cur" id="cur">0:00</span>
+    <input type="range" id="seek" min="0" max="1000" step="1" value="0" aria-label="Seek">
+    <span class="p-time dur" id="dur">0:00</span>
+  </div>
+</div>
+<audio id="audio" preload="none"></audio>
+
+<script src="assets/data.js"></script>
+<script src="assets/work.js"></script>
+</body>
+</html>
