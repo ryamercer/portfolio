@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snake Sessions — Ryan Mercer</title>
+<meta name="description" content="Live WSUM 91.7 FM Snake Sessions recorded, mixed and mastered by Ryan Mercer, with audio and video.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Snake Sessions — Ryan Mercer">
+<meta property="og:description" content="Live WSUM 91.7 FM Snake Sessions recorded, mixed and mastered by Ryan Mercer, with audio and video.">
+<meta property="og:image" content="https://ryamercer.github.io/portfolio/img/drum-kit-miked-up.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23ff5a3c'/%3E%3Ctext x='16' y='21' font-family='Arial' font-weight='bold' font-size='13' text-anchor='middle' fill='%231d1b3a'%3ERM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="wordmark" href="index.html">Ryan Mercer</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="sessions.html" aria-current="page">Snake Sessions</a>
+      <a href="radio.html">Radio</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <div class="page-head">
+      <h1 class="page-title">Snake Sessions</h1>
+    </div>
+
+    <section class="intro-grid">
+      <div>
+        <p class="lede">WSUM Snake Sessions are live sets by bands, broadcast on 91.7 FM and filmed for YouTube. I was the recording tech and audio tech for them.</p>
+        <p class="lede" style="margin-top:1em">I set up the mics, inputs and everything in the signal chain. I recorded each set in Adobe Audition and mixed the band live on an Allen &amp; Heath SQ5, which feeds the FM broadcast, and I ran each artist&rsquo;s monitor mix. Afterward I mixed and mastered the recording in Audition for YouTube and streaming platforms.</p>
+        <p class="pills-label">Gear</p>
+        <ul class="pills">
+          <li>Allen &amp; Heath SQ5</li><li>Shure SM58</li><li>Shure SM57</li><li>Shure SM81</li><li>Beta 52A</li><li>Beta 56A</li><li>Whirlwind IMP 2 DI</li><li>ART headphone amp</li><li>R&Oslash;DECaster Pro II</li><li>Adobe Audition</li>
+        </ul>
+      </div>
+      <div class="pic-stack">
+        <figure><div class="pic " style="--c:var(--sun)"><img src="img/clean-teardown.jpg" width="2000" height="1500" alt="Mics, cables and stands neatly coiled after a session"></div><figcaption>Teardown after a session.</figcaption></figure>
+        <figure><div class="pic " style="--c:var(--tomato)"><img src="img/drum-kit-miked-up.jpg" width="2000" height="1500" alt="A drum kit miked up for a session" loading="lazy"></div><figcaption>Drum kit miked up.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="h2">Recordings</h2>
+      <noscript><p class="empty-note">The recordings list needs JavaScript turned on.</p></noscript>
+      <ul class="rec-list" id="musicList"></ul>
+    </section>
+
+    <section class="section">
+      <h2 class="h2">Interviews</h2>
+      <p style="margin-bottom:20px">Artist interviews recorded after sessions. Others conducted the interviews. I recorded and mixed the audio for FM and streaming.</p>
+      <ul class="rec-list" id="interviewList"></ul>
+    </section>
+
+    <section class="section">
+      <h2 class="h2">Adobe Audition</h2>
+      <div class="tiles">
+        <div class="tile" style="--c:var(--sun)"><h3>Multitrack recording</h3><p>Recording a full band live, one track per input.</p></div>
+        <div class="tile" style="--c:var(--mint)"><h3>Adaptive noise reduction</h3><p>Taking steady background noise out of a take.</p></div>
+        <div class="tile" style="--c:var(--tomato)"><h3>Audio repair</h3><p>Fixing plosives, clicks, and pops.</p></div>
+        <div class="tile" style="--c:var(--card)"><h3>Advanced Mixing</h3><p>Focusing on the fundamentals of balance, dimension, EQ, and dynamics.</p></div>
+        <div class="tile" style="--c:var(--sun)"><h3>Mastering for streaming</h3><p>Streaming version at &minus;14 LUFS, master at &minus;23 LUFS.</p></div>
+        <div class="tile" style="--c:var(--mint)"><h3>Premiere and Audition</h3><p>Moving between the video edit and the audio mix.</p></div>
+      </div>
+      <div class="grid2" style="margin-top:36px">
+        <figure><div class="pic wide" style="--c:var(--blue)"><img src="img/alewives-audition-file-multitrack.jpg" width="2000" height="1500" alt="A multitrack session in Adobe Audition" loading="lazy"></div><figcaption>Multitrack session.</figcaption></figure>
+        <figure><div class="pic wide" style="--c:var(--mint)"><img src="img/alewives-audition-file-mixer-01.jpg" width="2000" height="1500" alt="The mixer panel in Adobe Audition" loading="lazy"></div><figcaption>Mixer panel in the same session.</figcaption></figure>
+      </div>
+    </section>
+
+    <div class="player" id="player" hidden>
+      <button class="pp" id="pp" type="button" aria-label="Play"></button>
+      <div class="p-meta">
+        <div class="p-title" id="pTitle"></div>
+        <div class="p-sub" id="pSub"></div>
+      </div>
+      <div class="p-scrub">
+        <span class="p-time cur" id="cur">0:00</span>
+        <input type="range" id="seek" min="0" max="1000" step="1" value="0" aria-label="Seek">
+        <span class="p-time dur" id="dur">0:00</span>
+      </div>
+    </div>
+    <audio id="audio" preload="none"></audio>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap bar">
+    <span>&copy; 2026 Ryan Mercer</span>
+    <span class="links">
+      <a href="mailto:rmercer105@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/ryan-mercer-7b6152267/" rel="noopener">LinkedIn</a>
+      <a href="Ryan%20Mercer%20Resume%20Prod%20Tech%20v05.pdf" data-resume>Resume</a>
+    </span>
+  </div>
+</footer>
+
+<script src="assets/data.js"></script>
+<script src="assets/work.js"></script>
+</body>
+</html>

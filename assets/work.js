@@ -1,4 +1,4 @@
-/* Work page: recording lists, single bottom player, YouTube embeds.
+/* Sessions and Radio pages: recording lists, single bottom player, YouTube embeds.
    Audio and video are mutually exclusive: starting one pauses the other. */
 (function () {
   "use strict";
@@ -14,14 +14,15 @@
     interview: recs.filter(function (r) { return r.type === "interview"; })
   };
 
-  var audio = document.getElementById("audio");
-  var player = document.getElementById("player");
-  var ppBtn = document.getElementById("pp");
-  var pTitle = document.getElementById("pTitle");
-  var pSub = document.getElementById("pSub");
-  var seek = document.getElementById("seek");
-  var curEl = document.getElementById("cur");
-  var durEl = document.getElementById("dur");
+  function node(id, tag) { return document.getElementById(id) || document.createElement(tag || "div"); }
+  var audio = document.getElementById("audio") || new Audio();
+  var player = node("player");
+  var ppBtn = node("pp", "button");
+  var pTitle = node("pTitle");
+  var pSub = node("pSub");
+  var seek = node("seek", "input");
+  var curEl = node("cur");
+  var durEl = node("dur");
 
   var currentId = null;
 
@@ -52,6 +53,7 @@
 
   function renderList(elId, items) {
     var el = document.getElementById(elId);
+    if (!el) { return; }
     if (!items.length) {
       el.outerHTML = '<p class="empty-note">Nothing here yet.</p>';
       return;
@@ -268,6 +270,7 @@
   /* ---------------- featured video ---------------- */
 
   var F = FEATURED;
+  if (document.getElementById("facade")) {
   var facade = document.getElementById("facade");
   var facadeImg = document.getElementById("facadeImg");
   var featEmbed = document.getElementById("featEmbed");
@@ -284,8 +287,9 @@
       close: function () { facade.hidden = false; featEmbed.hidden = true; }
     });
   });
+  }
 
-  /* ---------------- jump to a recording from the home page ---------------- */
+  /* ---------------- jump to a recording from the home page or a link ---------------- */
 
   if (location.hash) {
     var t = document.getElementById(location.hash.slice(1));

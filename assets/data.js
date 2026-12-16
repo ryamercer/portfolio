@@ -27,7 +27,7 @@ const SITE = {
   resume: "Ryan Mercer Resume Prod Tech v05.pdf"
 };
 
-/* The on-air video shown at the top of the Work page. */
+/* The on-air video shown on the Radio page. */
 const FEATURED = {
   title: "Behind the Sessions",
   subtitle: "How We Make WSUM Snake Sessions",
@@ -36,7 +36,7 @@ const FEATURED = {
 };
 
 const RECORDINGS = [
-  { type: "music", date: "2026-12-11", title: "Deep Dive", tags: "",
+  { type: "music", date: "2026-12-11", title: "Deep Dive", tags: "Indie Rock, Indie Pop",
     file: "2026-12-11 Deep Dive Master Excerpt.m4a", youtube: "" },
 
   { type: "music", date: "2026-11-21", title: "Graham Hunt", tags: "Indie Rock, Power Pop",
@@ -57,14 +57,14 @@ const RECORDINGS = [
     file: "2026-09-25 abalone Master Excerpt.m4a", youtube: "ICe15nan06g" },
   { type: "music", date: "2026-09-18", title: "Hush Now, Sweet Halo", tags: "Shoegaze, Alternative Metal",
     file: "2026-09-18 Hush Now, Sweet Halo Master Excerpt.m4a", youtube: "T1RH2K511uY" },
-  { type: "music", date: "2026-09-11", title: "Why Bonnie", tags: "",
-    file: "2026-09-11 Why Bonnie excerpt.m4a", youtube: "" },
+  { type: "music", date: "2026-09-11", title: "Why Bonnie", tags: "Indie Rock, Indie Pop",
+    file: "2026-09-11 Why Bonnie excerpt.m4a", youtube: "J7zWDgCYZp8" },
   { type: "music", date: "2026-08-24", title: "Deadset", tags: "Alternative Rock, Shoegaze",
-    file: "2026-08-24 Deadset excerpt.m4a", youtube: "" },
+    file: "2026-08-24 Deadset excerpt.m4a", youtube: "XP4PrzdFpak" },
   { type: "music", date: "2026-08-21", title: "Croix Du Nord", tags: "Indie Folk, Singer-Songwriter",
-    file: "2026-08-21 Croix Du Nord excerpt.m4a", youtube: "" },
+    file: "2026-08-21 Croix Du Nord excerpt.m4a", youtube: "fXOMPoDchFg" },
   { type: "music", date: "2026-08-14", title: "Charlie Boy", tags: "Indie Rock, Alternative Rock",
-    file: "2026-08-14 Charlie Boy excerpt.m4a", youtube: "" },
+    file: "2026-08-14 Charlie Boy excerpt.m4a", youtube: "7SE5BKiljC0" },
   { type: "music", date: "2026-08-07", title: "diog3n3s", tags: "Indie Folk, Singer-Songwriter",
     file: "2026-08-07 diog3n3s excerpt.m4a", youtube: "UYB5IYjAgcY" },
   { type: "music", date: "2026-06-26", title: "Steeplechase", tags: "Indie Pop, Singer-Songwriter",
@@ -84,10 +84,9 @@ const RECORDINGS = [
 
 var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
-function fmtDate(s) {
-  var p = s.split("-").map(Number);
-  return MONTHS[p[1] - 1] + " " + p[2] + ", " + p[0];
-}
+/* Dates are shown as YYYY-MM-DD (UTC). To show a different day than the
+   filename, add  shown: "2026-12-12"  to that recording. */
+function fmtDate(s) { return s; }
 
 function esc(s) {
   return String(s).replace(/[&<>"']/g, function (c) {
