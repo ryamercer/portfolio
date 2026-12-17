@@ -14,19 +14,19 @@ I've hosted a show on WSUM 91.7 FM in Madison since spring 2025, and I spend mos
 
 <div class="studio-grid">
   <figure>
-    <img src="assets/images/fm-studio-wide-shot.jpg" alt="WSUM FM studio">
+    <img src="./assets/images/fm-studio-wide-shot.jpg" alt="WSUM FM studio">
     <figcaption>FM studio.</figcaption>
   </figure>
   <figure>
-    <img src="assets/images/fm-studio-board.jpg" alt="Board in the WSUM FM studio">
+    <img src="./assets/images/fm-studio-board.jpg" alt="Board in the WSUM FM studio">
     <figcaption>FM studio board.</figcaption>
   </figure>
   <figure>
-    <img src="assets/images/prod-studio-wide-shot.jpg" alt="WSUM production studio">
+    <img src="./assets/images/prod-studio-wide-shot.jpg" alt="WSUM production studio">
     <figcaption>Production studio.</figcaption>
   </figure>
   <figure>
-    <img src="assets/images/prod-studio-board.jpg" alt="Board in the WSUM production studio">
+    <img src="./assets/images/prod-studio-board.jpg" alt="Board in the WSUM production studio">
     <figcaption>Production studio board.</figcaption>
   </figure>
 </div>
