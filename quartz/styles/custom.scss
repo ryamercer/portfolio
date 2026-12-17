@@ -1,3 +1,48 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+
+/* WSUM studio photo grid */
+.studio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.studio-grid figure {
+  margin: 0;
+}
+
+.studio-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.studio-grid figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+@media (max-width: 600px) {
+  .studio-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Hide the expand arrow on empty Explorer folders (About / Experience). */
+.explorer .nav-folder:has(> .folder-outer > .nav-folder-children > .tree-item-spacer:only-child) .folder-icon {
+  display: none;
+}
+
+/* Slightly soften the existing accent colors. */
+:root {
+  --secondary: #7894a6;
+  --tertiary: #8ba9a1;
+}
